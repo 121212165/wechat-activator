@@ -75,7 +75,7 @@
     "ts-node": "^10.9.2",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3",
-    "vite": "^4.5.14",
+    "vite": "^6.4.6",
     "weapp-tailwindcss": "^4.9.4"
   },
   "resolutions": {
